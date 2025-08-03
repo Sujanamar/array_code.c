@@ -21,10 +21,10 @@ int main() {
       }
         }
     }
-       printf("Sorted array: ");
+       printf("Sorted arr: ");
     for(i = 0; i < n; i++)
 
-	     printf("%d ", arr[i]);
+	     printf("%d ", array[i]);
 
     return 0;
 }
